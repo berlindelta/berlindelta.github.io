@@ -2,7 +2,7 @@
 <br>
 <br>
 
-Dezember 2026: Pop Up Store Pankow - <a href="https://www.artspring.berlin/weihnachtliche-verkaufsausstellung-im-pop-up-store-2/" target=_blank>Artspring Weihnachtliche Verkaufsausstellung</a>: <a href="https://mastodon.art/@NoBird/117713044796969507" target=_blank>"Immer alles richtig machen" und "Essen nur bei Hunger"</a>
+Dezember 2026: Pop Up Store <a href="https://www.artspring.berlin/weihnachtliche-verkaufsausstellung-im-pop-up-store-2/" target=_blank>Artspring - Weihnachtliche Verkaufsausstellung</a>: <a href="https://mastodon.art/@NoBird/117713044796969507" target=_blank>"Immer alles richtig machen" und "Essen nur bei Hunger"</a>
 
 September-November 2026: iolux <a href="https://iolux.de/alle-latten-am-zaun-26-sep-bis-24-okt-2026-verrueckt-prolog-nr-30/" target=_blank>Ausstellung Alle Latten am Zaun</a>: "<a href="https://photos.app.goo.gl/M7JvsAFmKNyoYPXAA" target=_blank>Resonanzkäfig (Installation mit Zeichnungen)</a>"
 
